@@ -1,0 +1,32 @@
+{
+  "cli": {
+    "version": ">= 15.0.14",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "env": {
+        "EXPO_PUBLIC_API_URL": "https://api.momnto.app/api/v1/",
+        "EXPO_PUBLIC_MAPBOX_API_URL": "https://api.mapbox.com/search"
+      }
+    },
+    "preview": {
+      "distribution": "internal"
+    },
+    "production": {
+      "autoIncrement": true,
+      "android": {
+        "buildType": "apk"
+      },
+      "env": {
+        "EXPO_PUBLIC_API_URL": "https://api.momnto.app/api/v1/",
+        "EXPO_PUBLIC_MAPBOX_API_URL": "https://api.mapbox.com/search"
+      }
+    }
+  },
+  "submit": {
+    "production": {}
+  }
+}

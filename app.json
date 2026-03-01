@@ -1,0 +1,77 @@
+{
+  "expo": {
+    "name": "momentobusiness",
+    "slug": "momento-business-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "owner": "monkeytech",
+    "icon": "./assets/images/testing1.png",
+    "scheme": "momentobusiness",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F5F4F9"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "monkeytech.momento.business",
+      "associatedDomains": [
+        "applinks:go.momnto.app"
+      ]
+    },
+    "android": {
+      "icon": "./assets/images/logo-square.png",
+      "package": "monkeytech.momento.business",
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "autoVarify": true,
+          "data": [
+            {
+              "scheme": "https",
+              "host": "go.momnto.app"
+            }
+          ],
+          "category": [
+            "BROWSABLE",
+            "DEFAULT"
+          ]
+        },
+        {
+          "action": "VIEW",
+          "data": [
+            {
+              "scheme": "momentobusiness"
+            }
+          ],
+          "category": [
+            "BROWSABLE",
+            "DEFAULT"
+          ]
+        }
+      ]
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "@bugsnag/plugin-expo-eas-sourcemaps"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "eas": {
+        "projectId": "0fa53bb2-bb9a-40bc-96c8-b52b4b295643"
+      },
+      "expo.modules.kotlinVersion": "1.9.25",
+      "bugsnag": {
+        "apiKey": "3ea6d447e0c4dddb126b3bfe4994d5aa"
+      }
+    }
+  }
+}
